@@ -3,6 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0F19" />
+    <meta
+      name="description"
+      content="OpenStack 云计算平台实践 · 交互式全书保姆手册与 AI 智能体空间"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="OpenStack手册" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230B0F19'/%3E%3Crect x='22' y='26' width='84' height='18' rx='6' fill='%2322d3ee'/%3E%3Crect x='22' y='55' width='84' height='18' rx='6' fill='%2310b981'/%3E%3Crect x='22' y='84' width='84' height='18' rx='6' fill='%2338bdf8'/%3E%3C/svg%3E"
+    />
     <title>OpenStack 云计算平台实践 · 交互式全书保姆手册</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -10,10 +24,21 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-B-THJ9dF.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C1jaTqbF.css">
+    <script type="module" crossorigin src="./assets/index-D6KpPaOK.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/react-vendor-BqH9RPIO.js">
+    <link rel="modulepreload" crossorigin href="./assets/handbook-data-DXaPAJrl.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-vendor-D6V9QAub.js">
+    <link rel="modulepreload" crossorigin href="./assets/motion-vendor-DwsiNpiW.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CFoHth6Z.css">
   </head>
   <body class="antialiased selection:bg-cyan-500/30 selection:text-cyan-700 dark:selection:text-cyan-200">
     <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('./sw.js').catch(function () {});
+        });
+      }
+    </script>
   </body>
 </html>
